@@ -1,0 +1,16 @@
+# Core dependencies for RAG system
+streamlit
+ollama
+chromadb
+sentence-transformers>=2.6
+pymupdf
+numpy
+pandas
+python-dotenv
+
+# Optional: Alternative vector store
+faiss-cpu
+
+# Additional utilities
+tqdm
+typing-extensions
